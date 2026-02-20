@@ -8,8 +8,8 @@
 
 ## Клонирование репозитория:
 ```bash
-git clone https://github.com/Maksim-73/csv_script.git
-cd csv_script 
+git clone https://github.com/Maksim-73/test_task_csv.git
+cd test_task_csv 
 ```
 
 ## Установка зависимостей
