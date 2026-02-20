@@ -1,0 +1,14 @@
+# pyproject.toml - добавь в корень проекта (для конфигов ruff, pytest, mypy)
+[tool.ruff]
+line-length = 88
+extend-ignore = ["E501", "F401"]  # примеры игноров, подкорректируй по нужде
+extend-select = ["UP"]  # python-upgrade rules
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+addopts = "--cov=src --cov-report=term-missing --cov-fail-under=80"
+
+[tool.mypy]
+python_version = "3.9"
+ignore_missing_imports = true
+strict = true
